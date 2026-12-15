@@ -1,0 +1,63 @@
+2026-12-14 23:44:51,407 -INFO - Websocket connected 
+2026-12-14 23:44:51,408 -INFO - Connected to Binance 
+2026-12-14 23:44:58,983 -ERROR - socket error report 
+Traceback (most recent call last):
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websocket\_app.py", line 451, in initialize_socket
+    dispatcher.read(self.sock.sock, read, check)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websocket\_dispatcher.py", line 106, in read
+    if self.select(sock, sel):
+       ~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websocket\_dispatcher.py", line 122, in select
+    r = sel.select(self.ping_timeout)
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\selectors.py", line 314, in select
+    r, w, _ = self._select(self._readers, self._writers, [], timeout)
+              ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\selectors.py", line 305, in _select
+    r, w, x = select.select(r, w, w, timeout)
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+2026-12-14 23:44:59,393 -INFO - socket close with status:None 
+2026-12-14 23:44:59,393 -INFO - tearing down on exception  
+2026-12-15 00:06:53,715 -INFO - Websocket connected 
+2026-12-15 00:06:53,716 -INFO - Connected to Binance 
+2026-12-15 00:07:00,576 -ERROR - socket error report 
+Traceback (most recent call last):
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websocket\_app.py", line 451, in initialize_socket
+    dispatcher.read(self.sock.sock, read, check)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websocket\_dispatcher.py", line 106, in read
+    if self.select(sock, sel):
+       ~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websocket\_dispatcher.py", line 122, in select
+    r = sel.select(self.ping_timeout)
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\selectors.py", line 314, in select
+    r, w, _ = self._select(self._readers, self._writers, [], timeout)
+              ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\selectors.py", line 305, in _select
+    r, w, x = select.select(r, w, w, timeout)
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+2026-12-15 00:07:00,908 -INFO - socket close with status:None 
+2026-12-15 00:07:00,908 -INFO - tearing down on exception  
+2026-12-15 12:07:56,195 -INFO - Websocket connected 
+2026-12-15 12:07:56,196 -INFO - Connected to Binance 
+2026-12-15 12:08:09,056 -ERROR - socket error report 
+Traceback (most recent call last):
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websocket\_app.py", line 451, in initialize_socket
+    dispatcher.read(self.sock.sock, read, check)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websocket\_dispatcher.py", line 106, in read
+    if self.select(sock, sel):
+       ~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websocket\_dispatcher.py", line 122, in select
+    r = sel.select(self.ping_timeout)
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\selectors.py", line 314, in select
+    r, w, _ = self._select(self._readers, self._writers, [], timeout)
+              ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MrX\AppData\Local\Python\pythoncore-3.14-64\Lib\selectors.py", line 305, in _select
+    r, w, x = select.select(r, w, w, timeout)
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+2026-12-15 12:08:09,509 -INFO - socket close with status:None 
+2026-12-15 12:08:09,509 -INFO - tearing down on exception  
